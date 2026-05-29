@@ -32,11 +32,3 @@ I wanted to walk Connect's new-customer integration path firsthand — treating 
 - `sync-patient.js` — M2M auth + creates a patient via GraphQL
 - `index.html` — Embeds `<photon-prescribe-workflow>` and logs events
 
-## What I observed
-
-See the teardown doc for findings. Highlights:
-
-- Patient address required for prescribing but not for patient creation — silent gap between API contract and Element workflow
-- Elements failed silently when loaded from CDN, worked from npm
-- Phone validation error message uninformative (reserved 555 range rejected without context)
-- The `externalId` propagates cleanly through to the prescriber UI — smart design call
